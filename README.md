@@ -1,13 +1,9 @@
 # 🐾 Clínica Veterinária Pet Feliz
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-100%25-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/status-concluído-success?style=for-the-badge)
-
 Projeto de **modelagem de banco de dados relacional** e **operações CRUD** em SQL para o gerenciamento de uma clínica veterinária, desenvolvido em **PostgreSQL** por meio da plataforma **Supabase**.
 
----
+> [!NOTE]
+> 🚧 Este projeto ainda está em andamento e está sujeito a alterações.
 
 ## 📖 Sobre o projeto
 
@@ -166,12 +162,12 @@ Não é necessário instalar nada na máquina local. Basta uma conta gratuita no
 
 ## 👤 Autor
 
-**[Seu Nome]**
+**Vitória Azoni Amaral**
 
-- 💼 LinkedIn: [linkedin.com/in/seu-usuario](https://linkedin.com/in/seu-usuario)
-- 🐙 GitHub: [github.com/seu-usuario](https://github.com/seu-usuario)
-- 📧 E-mail: seu-email@exemplo.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitoriaazoni)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azoni097)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitoriaaamaral8@exemplo.com)
 
 ---
 
-<p align="center">Feito com 💙 e muito SQL.</p>
+<p align="center">
